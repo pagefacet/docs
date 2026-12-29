@@ -67,6 +67,10 @@ Concise summaries of PageFacet comparison pages, each linking to the canonical c
 - [PageFacet vs Cloudflare Browser Rendering](articles/vs-cloudflare-browser-rendering.md) — Turnkey capture API vs Workers browser compute ([full comparison](https://pagefacet.dev/vs/cloudflare-browser-rendering))
 - [Screenshot API vs Self-Hosted Headless Chrome](articles/guide-screenshot-api-vs-headless-chrome.md) — Total cost and operational surface ([full guide](https://pagefacet.dev/guides/screenshot-api-vs-headless-chrome))
 - [URL to Markdown for RAG & AI Agents](articles/guide-url-to-markdown-for-rag-agents.md) — Clean extraction, verdicts, SHA-256 dedup, and budget caps ([full guide](https://pagefacet.dev/guides/url-to-markdown-for-rag-agents))
+- [PageFacet vs Microlink](articles/vs-microlink.md) — Non-expiring PAYG vs shared monthly quotas ([full comparison](https://pagefacet.dev/vs/microlink))
+- [PageFacet vs ApiFlash](articles/vs-apiflash.md) — Bundled capture & tokens vs image-only Lambda plans ([full comparison](https://pagefacet.dev/vs/apiflash))
+- [Extract Website Design Tokens Programmatically](articles/guide-extract-website-design-tokens-programmatically.md) — Computed fonts, palettes, radii, and screenshots in one call ([full guide](https://pagefacet.dev/guides/extract-website-design-tokens-programmatically))
+- [MCP Web Browsing Tools with Hard Cost Budgets](articles/guide-mcp-web-browsing-tools-cost-budget.md) — Hosted Streamable HTTP MCP with per-call USD caps ([full guide](https://pagefacet.dev/guides/mcp-web-browsing-tools-cost-budget))
 <!-- articles:end -->
 
 ## 中文说明

@@ -11,3 +11,7 @@ Short factual summaries of PageFacet vendor comparison pages and engineering gui
 - [PageFacet vs Cloudflare Browser Rendering](vs-cloudflare-browser-rendering.md) — <https://pagefacet.dev/vs/cloudflare-browser-rendering>
 - [Screenshot API vs Self-Hosted Headless Chrome](guide-screenshot-api-vs-headless-chrome.md) — <https://pagefacet.dev/guides/screenshot-api-vs-headless-chrome>
 - [URL to Markdown for RAG & AI Agents](guide-url-to-markdown-for-rag-agents.md) — <https://pagefacet.dev/guides/url-to-markdown-for-rag-agents>
+- [PageFacet vs Microlink](vs-microlink.md) — <https://pagefacet.dev/vs/microlink>
+- [PageFacet vs ApiFlash](vs-apiflash.md) — <https://pagefacet.dev/vs/apiflash>
+- [Extract Website Design Tokens Programmatically](guide-extract-website-design-tokens-programmatically.md) — <https://pagefacet.dev/guides/extract-website-design-tokens-programmatically>
+- [MCP Web Browsing Tools with Hard Cost Budgets](guide-mcp-web-browsing-tools-cost-budget.md) — <https://pagefacet.dev/guides/mcp-web-browsing-tools-cost-budget>
