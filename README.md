@@ -44,6 +44,13 @@
 - [pagefacet/pagefacet-python](https://github.com/pagefacet/pagefacet-python) — Sync & async Python SDK + Colab notebook (MIT)
 - [pagefacet/pagefacet-js](https://github.com/pagefacet/pagefacet-js) — Zero-dependency TypeScript/JavaScript SDK (MIT)
 - [pagefacet/n8n-nodes-pagefacet](https://github.com/pagefacet/n8n-nodes-pagefacet) — n8n community node + workflows (MIT)
+- [pagefacet/apify-pagefacet-scraper](https://github.com/pagefacet/apify-pagefacet-scraper) — Apify Pay-Per-Event Actor for screenshots, Markdown, ComputedDesign tokens, and site checks
+
+## Directories & Marketplaces
+
+- **Official MCP Registry**: `io.github.pagefacet/pagefacet-mcp`
+- **Glama**: <https://glama.ai/mcp/servers/pagefacet/pagefacet-mcp>
+- **RapidAPI**: <https://rapidapi.com/qizhengjiang/api/pagefacet-screenshot-markdown-design-tokens-api2>
 
 ## Comparison Summaries
 
