@@ -23,6 +23,7 @@
 | Free Web Tools | <https://pagefacet.dev/tools> |
 | OpenAPI 3.1 Spec | <https://pagefacet.dev/openapi.json> |
 | LLM Discovery Index | <https://pagefacet.dev/llms.txt> |
+| RSS 2.0 Feed | <https://pagefacet.dev/rss.xml> |
 | Hosted MCP Endpoint | `https://mcp.pagefacet.dev/mcp` |
 | x402 Discovery | <https://pagefacet.dev/.well-known/x402.json> |
 | Support Contact | `support@pagefacet.dev` |
@@ -71,6 +72,10 @@ Concise summaries of PageFacet comparison pages, each linking to the canonical c
 - [PageFacet vs ApiFlash](articles/vs-apiflash.md) — Bundled capture & tokens vs image-only Lambda plans ([full comparison](https://pagefacet.dev/vs/apiflash))
 - [Extract Website Design Tokens Programmatically](articles/guide-extract-website-design-tokens-programmatically.md) — Computed fonts, palettes, radii, and screenshots in one call ([full guide](https://pagefacet.dev/guides/extract-website-design-tokens-programmatically))
 - [MCP Web Browsing Tools with Hard Cost Budgets](articles/guide-mcp-web-browsing-tools-cost-budget.md) — Hosted Streamable HTTP MCP with per-call USD caps ([full guide](https://pagefacet.dev/guides/mcp-web-browsing-tools-cost-budget))
+- [PageFacet vs ScrapingBee](articles/vs-scrapingbee.md) — Flat non-expiring PAYG vs credit multipliers ([full comparison](https://pagefacet.dev/vs/scrapingbee))
+- [PageFacet vs Self-Hosted Playwright](articles/vs-playwright.md) — Managed API vs fleet operations ([full comparison](https://pagefacet.dev/vs/playwright))
+- [Website Screenshot & Markdown API Pricing Benchmark (2026)](articles/guide-website-screenshot-api-pricing-2026.md) — Normalized 11-provider pricing table ([full guide](https://pagefacet.dev/guides/website-screenshot-api-pricing-2026))
+- [Detect Parked Domains, Redirects & Bot Blocks](articles/guide-detect-parked-domains-and-bot-blocks-via-api.md) — Browser-free `/v1/site/check` preflight ([full guide](https://pagefacet.dev/guides/detect-parked-domains-and-bot-blocks-via-api))
 <!-- articles:end -->
 
 ## 中文说明

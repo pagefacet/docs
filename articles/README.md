@@ -15,3 +15,7 @@ Short factual summaries of PageFacet vendor comparison pages and engineering gui
 - [PageFacet vs ApiFlash](vs-apiflash.md) — <https://pagefacet.dev/vs/apiflash>
 - [Extract Website Design Tokens Programmatically](guide-extract-website-design-tokens-programmatically.md) — <https://pagefacet.dev/guides/extract-website-design-tokens-programmatically>
 - [MCP Web Browsing Tools with Hard Cost Budgets](guide-mcp-web-browsing-tools-cost-budget.md) — <https://pagefacet.dev/guides/mcp-web-browsing-tools-cost-budget>
+- [PageFacet vs ScrapingBee](vs-scrapingbee.md) — <https://pagefacet.dev/vs/scrapingbee>
+- [PageFacet vs Self-Hosted Playwright](vs-playwright.md) — <https://pagefacet.dev/vs/playwright>
+- [Website Screenshot & Markdown API Pricing Benchmark (2026)](guide-website-screenshot-api-pricing-2026.md) — <https://pagefacet.dev/guides/website-screenshot-api-pricing-2026>
+- [Detect Parked Domains, Redirects & Bot Blocks](guide-detect-parked-domains-and-bot-blocks-via-api.md) — <https://pagefacet.dev/guides/detect-parked-domains-and-bot-blocks-via-api>

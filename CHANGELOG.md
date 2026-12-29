@@ -10,6 +10,8 @@ User-facing product, API, MCP, and pricing updates for [PageFacet](https://pagef
 - Listed `pagefacet/apify-pagefacet-scraper`, Official MCP Registry (`io.github.pagefacet/pagefacet-mcp`), Glama listing & badges, and RapidAPI hub listing.
 - Added 2 vendor comparisons (`/vs/microlink`, `/vs/apiflash`) and 2 engineering guides (`/guides/extract-website-design-tokens-programmatically`, `/guides/mcp-web-browsing-tools-cost-budget`), synced canonical summaries under `articles/`.
 - Hardened `pagefacet/pagefacet-mcp` container build (multi-stage `npm ci`, non-root `USER node`) and added `SECURITY.md`.
+- Shipped official RSS 2.0 feed (`https://pagefacet.dev/rss.xml`), 2 vendor comparisons (`/vs/scrapingbee`, `/vs/playwright`), and 2 engineering guides (`/guides/website-screenshot-api-pricing-2026`, `/guides/detect-parked-domains-and-bot-blocks-via-api`), synced canonical summaries under `articles/`.
+- Fixed `pagefacet/pagefacet-js` relative `.ts` imports (`rewriteRelativeImportExtensions`) for strict Deno/JSR publishing compatibility.
 
 ## 2026-12-28
 
