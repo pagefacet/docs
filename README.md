@@ -40,11 +40,11 @@
 
 ## Official SDKs & Integrations
 
-- [pagefacet/pagefacet-mcp](https://github.com/pagefacet/pagefacet-mcp) — Stdio MCP server, CLI, and Agent Skills (MIT)
+- [pagefacet/pagefacet-mcp](https://github.com/pagefacet/pagefacet-mcp) — Stdio MCP server, CLI, and Agent Skills (MIT) · `npx -y pagefacet-mcp` ([npm](https://www.npmjs.com/package/pagefacet-mcp))
 - [pagefacet/pagefacet-go](https://github.com/pagefacet/pagefacet-go) — Zero-dependency Go SDK (MIT)
-- [pagefacet/pagefacet-python](https://github.com/pagefacet/pagefacet-python) — Sync & async Python SDK + Colab notebook (MIT)
-- [pagefacet/pagefacet-js](https://github.com/pagefacet/pagefacet-js) — Zero-dependency TypeScript/JavaScript SDK (MIT)
-- [pagefacet/n8n-nodes-pagefacet](https://github.com/pagefacet/n8n-nodes-pagefacet) — n8n community node + workflows (MIT)
+- [pagefacet/pagefacet-python](https://github.com/pagefacet/pagefacet-python) — Sync & async Python SDK + Colab notebook (MIT) · `pip install pagefacet` ([PyPI](https://pypi.org/project/pagefacet/))
+- [pagefacet/pagefacet-js](https://github.com/pagefacet/pagefacet-js) — Zero-dependency TypeScript/JavaScript SDK (MIT) · `npm install pagefacet` ([npm](https://www.npmjs.com/package/pagefacet)) · `deno add jsr:@pagefacet/pagefacet` ([JSR](https://jsr.io/@pagefacet/pagefacet))
+- [pagefacet/n8n-nodes-pagefacet](https://github.com/pagefacet/n8n-nodes-pagefacet) — n8n community node + workflows (MIT) · `n8n-nodes-pagefacet` ([npm](https://www.npmjs.com/package/n8n-nodes-pagefacet))
 - [pagefacet/apify-pagefacet-scraper](https://github.com/pagefacet/apify-pagefacet-scraper) — Apify Pay-Per-Event Actor for screenshots, Markdown, ComputedDesign tokens, and site checks
 - [pagefacet/dify-plugin-pagefacet](https://github.com/pagefacet/dify-plugin-pagefacet) — Dify tool plugin (5 read-only tools, MIT)
 
