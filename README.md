@@ -45,6 +45,7 @@
 - [pagefacet/pagefacet-js](https://github.com/pagefacet/pagefacet-js) — Zero-dependency TypeScript/JavaScript SDK (MIT)
 - [pagefacet/n8n-nodes-pagefacet](https://github.com/pagefacet/n8n-nodes-pagefacet) — n8n community node + workflows (MIT)
 - [pagefacet/apify-pagefacet-scraper](https://github.com/pagefacet/apify-pagefacet-scraper) — Apify Pay-Per-Event Actor for screenshots, Markdown, ComputedDesign tokens, and site checks
+- [pagefacet/dify-plugin-pagefacet](https://github.com/pagefacet/dify-plugin-pagefacet) — Dify tool plugin (5 read-only tools, MIT)
 
 ## Directories & Marketplaces
 
