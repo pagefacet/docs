@@ -3,6 +3,12 @@
 User-facing product, API, MCP, and pricing updates for [PageFacet](https://pagefacet.dev). Dates are in UTC+8.
 
 <!-- changelog:start -->
+## 2026-12-29
+
+- Published `pagefacet/dify-plugin-pagefacet` (`v0.1.0`, MIT, 5 read-only tools) and submitted Marketplace PR `langgenius/dify-plugins#4615`.
+- Expanded `pagefacet.dev` with 3 vendor comparisons (`/vs/browserless`, `/vs/apify`, `/vs/cloudflare-browser-rendering`) and 2 engineering guides (`/guides/screenshot-api-vs-headless-chrome`, `/guides/url-to-markdown-for-rag-agents`), synced canonical summaries under `articles/`.
+- Listed `pagefacet/apify-pagefacet-scraper`, Official MCP Registry (`io.github.pagefacet/pagefacet-mcp`), Glama listing & badges, and RapidAPI hub listing.
+
 ## 2026-12-28
 
 - Published official open-source documentation, OpenAPI 3.1 spec, MCP Server Card, stdio MCP server (`pagefacet-mcp`), Go/Python/TypeScript SDKs, and n8n community node under `github.com/pagefacet`.

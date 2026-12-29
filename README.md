@@ -62,6 +62,11 @@ Concise summaries of PageFacet comparison pages, each linking to the canonical c
 - [PageFacet vs ScreenshotOne](articles/vs-screenshotone.md) — `$3/1K` single & `$5/1K` dual screenshots with ComputedDesign ([full comparison](https://pagefacet.dev/vs/screenshotone))
 - [PageFacet vs Urlbox](articles/vs-urlbox.md) — Flat PAYG rendering with hard budget caps ([full comparison](https://pagefacet.dev/vs/urlbox))
 - [PageFacet vs Jina Reader](articles/vs-jina-reader.md) — Flat per-URL Markdown, screenshots, and design tokens ([full comparison](https://pagefacet.dev/vs/jina-reader))
+- [PageFacet vs Browserless](articles/vs-browserless.md) — Flat per-call capture vs monthly browser units ([full comparison](https://pagefacet.dev/vs/browserless))
+- [PageFacet vs Apify](articles/vs-apify.md) — Flat per-call rates vs cloud Actor compute ([full comparison](https://pagefacet.dev/vs/apify))
+- [PageFacet vs Cloudflare Browser Rendering](articles/vs-cloudflare-browser-rendering.md) — Turnkey capture API vs Workers browser compute ([full comparison](https://pagefacet.dev/vs/cloudflare-browser-rendering))
+- [Screenshot API vs Self-Hosted Headless Chrome](articles/guide-screenshot-api-vs-headless-chrome.md) — Total cost and operational surface ([full guide](https://pagefacet.dev/guides/screenshot-api-vs-headless-chrome))
+- [URL to Markdown for RAG & AI Agents](articles/guide-url-to-markdown-for-rag-agents.md) — Clean extraction, verdicts, SHA-256 dedup, and budget caps ([full guide](https://pagefacet.dev/guides/url-to-markdown-for-rag-agents))
 <!-- articles:end -->
 
 ## 中文说明
